@@ -66,7 +66,7 @@ Dernière mise à jour : [date]
 | 13 | Piratage de serveurs web | 0 / 5 |
 | 14 | Piratage d'applications web | 0 / 8 |
 | 15 | Injection SQL | 0 / 2 |
-| 16 | Piratage des réseaux sans fil | 0 / 3 |
+| 16 | Piratage des réseaux sans fil | 3 / 3 |
 | 17 | Piratage des plateformes mobiles | 0 / 3 |
 | 18 | Piratage IoT et OT | 0 / 2 |
 | 19 | Cloud computing | 0 / 2 |
